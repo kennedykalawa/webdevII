@@ -211,7 +211,7 @@ $totalMismatch = ($clientTotal !== '' && (int) $clientTotal !== $fees['total']);
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Student Technology and Innovation Conference. All rights reserved.</p>
+        <p>&copy; 2027 Student Technology and Innovation Conference. All rights reserved.</p>
     </footer>
 </body>
 </html>
